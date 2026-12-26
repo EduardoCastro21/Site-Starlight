@@ -355,3 +355,173 @@ footer a {
         flex-direction: column;
     }
 }
+
+
+/* ========================================
+   PÁGINAS INDIVIDUAIS DOS PROJETOS
+======================================== */
+
+/* BANNER */
+
+.project-hero {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    color: white;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.education-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(10, 20, 50, .95),
+            rgba(10, 20, 50, .45)
+        ),
+        url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+}
+
+.inclusion-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(10, 20, 50, .95),
+            rgba(10, 20, 50, .45)
+        ),
+        url("https://images.unsplash.com/photo-1521737711867-e3b97375f902");
+}
+
+.project-hero-content {
+    max-width: 750px;
+}
+
+.project-hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.project-hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.project-label {
+    color: #40c4ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-label-dark {
+    color: #168ce0;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* APRESENTAÇÃO */
+
+.project-about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.project-about-content h2 {
+    font-size: 36px;
+    margin: 20px 0;
+    color: #202438;
+}
+
+.project-about-content p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.project-about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* OBJETIVOS */
+
+.project-objectives {
+    background: #f4f6fa;
+}
+
+.project-objectives .solutions {
+    margin-top: 40px;
+}
+
+/* GALERIA */
+
+.project-gallery {
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .project-hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .project-hero h1 {
+        font-size: 36px;
+    }
+
+    .project-about {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .project-about-content h2 {
+        font-size: 29px;
+    }
+
+    .project-about-image img {
+        height: 280px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 240px;
+    }
+
+}

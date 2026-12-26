@@ -22,22 +22,3 @@ menuLinks.forEach(link => {
 
 });
 
-
-// FORMULÁRIO DE CONTATO
-
-const contactForm = document.getElementById("contactForm");
-
-contactForm.addEventListener("submit", function(event) {
-
-    // Impede o recarregamento da página
-    event.preventDefault();
-
-    // Mensagem de confirmação
-    alert(
-        "Mensagem recebida! Configure um servidor para enviar o formulário."
-    );
-
-    // Limpa os campos
-    contactForm.reset();
-
-});
